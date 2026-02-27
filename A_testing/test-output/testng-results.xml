@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-24T08:55:06 IST" name="Suite" finished-at="2026-02-24T08:55:14 IST" duration-ms="7654">
+    <groups>
+      <group name="smoke">
+        <method signature="annotationafterbefore.three()[pri:0, instance:Automation_Testing.A_testing.annotationafterbefore@36ebc363]" name="three" class="Automation_Testing.A_testing.annotationafterbefore"/>
+        <method signature="priority.openg()[pri:0, instance:Automation_Testing.A_testing.priority@6a6cb05c]" name="openg" class="Automation_Testing.A_testing.priority"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2026-02-24T08:55:06 IST" name="Test" finished-at="2026-02-24T08:55:14 IST" duration-ms="7654">
+      <class name="Automation_Testing.A_testing.priority">
+        <test-method signature="openg()[pri:0, instance:Automation_Testing.A_testing.priority@6a6cb05c]" started-at="2026-02-24T08:55:07 IST" name="openg" finished-at="2026-02-24T08:55:14 IST" duration-ms="7530" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openg -->
+      </class> <!-- Automation_Testing.A_testing.priority -->
+      <class name="Automation_Testing.A_testing.annotationafterbefore">
+        <test-method signature="three()[pri:0, instance:Automation_Testing.A_testing.annotationafterbefore@36ebc363]" started-at="2026-02-24T08:55:07 IST" name="three" finished-at="2026-02-24T08:55:07 IST" duration-ms="20" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- three -->
+      </class> <!-- Automation_Testing.A_testing.annotationafterbefore -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
